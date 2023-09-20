@@ -16,15 +16,6 @@ local draw_normalized_trail_segment = drawing_util.draw_normalized_trail_segment
 local train_data_util = require("util.train_data")
 local create_train_data = train_data_util.create_train_data
 
-local function hex_to_rgb(hex)
-  hex = hex:gsub("#", "")
-  return {
-    r = tonumber("0x" .. hex:sub(1, 2)) / 255,
-    g = tonumber("0x" .. hex:sub(3, 4)) / 255,
-    b = tonumber("0x" .. hex:sub(5, 6)) / 255,
-  }
-end
-
 -- save mod settings to global to reduce lookup time
 ---@return mod_settings
 local function get_mod_settings()
